@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plan de Proyecto: Serpentor • Gamer Edition</title>
+
+  <!-- Tailwind por CDN (rápido). Requiere internet -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="noise gridlines bg-[#06070c] text-[#d7e1ea] font-['JetBrains_Mono',monospace]">
+
+  <!-- NAV (fijo) -->
+  <header class="fixed top-0 left-0 right-0 z-50 backdrop-blur bg-black/60 border-b border-cyan-400/20">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="inline-block w-2 h-6 bg-[var(--neon-green)]"></span>
+        <!-- Logo circular -->
+        <img src="Serpentor.png" alt="Serpentor" class="h-8 w-8 logo-circle drop-shadow-[0_0_6px_rgba(57,255,20,.8)]" />
+        <span class="font-[Orbitron] tracking-widest text-lg text-[var(--neon-green)] glow">SERPENTOR</span>
+      </div>
+      <ul class="hidden md:flex items-center gap-6 text-sm">
+        <li><a href="#objetivos" class="navlink hover:text-white/90 text-cyan-100">Objetivos</a></li>
+        <li><a href="#importancia" class="navlink hover:text-white/90 text-cyan-100">Importancia</a></li>
+        <li><a href="#aspectos-clave" class="navlink hover:text-white/90 text-cyan-100">Claves</a></li>
+        <li><a href="#escalabilidad" class="navlink hover:text-white/90 text-cyan-100">Escalabilidad</a></li>
+        <li><a href="#metodologia" class="navlink hover:text-white/90 text-cyan-100">Metodología</a></li>
+        <li><a href="#metricas" class="navlink hover:text-white/90 text-cyan-100">Métricas</a></li>
+        <li><a href="#link" class="navlink hover:text-white/90 text-cyan-100">Link</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO (espacio extra por header fijo) -->
+  <section class="text-center pt-28 pb-12">
+    <div class="flex flex-col items-center">
+      <img src="Serpentor.png" alt="Serpentor" class="h-24 w-24 md:h-32 md:w-32 logo-circle drop-shadow-[0_0_22px_rgba(57,255,20,.6)]" />
+      <h1 class="mt-4 text-5xl md:text-7xl font-[Orbitron] font-bold tracking-widest glow">SERPENTOR</h1>
+    </div>
+    <p class="mt-3 text-lg md:text-xl text-[var(--neon-pink)]">El mentor digital para aprender a programar</p>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 space-y-14 pb-24">
+
+    <!-- 1. Objetivos (Específicos debajo del General) -->
+    <section id="objetivos" class="cyber p-6 md:p-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--neon-green)] font-[Orbitron]">🎯 1. Objetivos del Proyecto</h2>
+      <div class="mt-6 space-y-6">
+        <div class="content-panel p-5">
+          <h3 class="text-lg font-bold text-[var(--neon-cyan)]">Objetivo General</h3>
+          <p class="mt-2 text-base md:text-lg text-cyan-100/90 leading-relaxed">
+            Desarrollar un chatbot pedagógico en <span class="text-[var(--neon-pink)] font-bold">Python</span> que transforme a Gemini en un mentor de programación, capaz de guiar a los usuarios mediante diálogo socrático, recursos inteligentes y retroalimentación personalizada, reduciendo la brecha entre teoría y práctica en el aprendizaje de la programación.
+          </p>
+        </div>
+        <div class="content-panel p-5">
+          <h3 class="text-lg font-bold text-[var(--neon-cyan)]">Objetivos Específicos</h3>
+          <ul class="mt-3 space-y-2 text-base md:text-lg list-disc list-inside marker:text-[var(--neon-pink)] text-cyan-100/90 leading-relaxed">
+            <li>Diseñar un flujo conversacional estructurado que promueva el razonamiento lógico del usuario y fomente el pensamiento computacional.</li>
+            <li>Implementar una primera versión del chatbot enfocada en los fundamentos de Python (variables, tipos de datos, condicionales, bucles, funciones y estructuras básicas).</li>
+            <li>
+              Validar la utilidad del sistema midiendo indicadores como:
+              <ul class="mt-2 ml-6 space-y-1 list-[square] marker:text-[var(--neon-green)]">
+                <li>nivel de confianza adquirido,</li>
+                <li>autonomía en la resolución de problemas,</li>
+                <li>y calidad del código generado por el usuario.</li>
+              </ul>
+            </li>
+            <li>Escalar el proyecto hacia rutas de especialización, incluyendo proyectos de automatización, ciencia de datos y desarrollo web con Python.</li>
+            <li>Desarrollar un entorno comunitario donde los usuarios puedan compartir proyectos, recibir retroalimentación y colaborar en un ecosistema de aprendizaje.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Importancia -->
+    <section id="importancia" class="cyber p-6 md:p-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--neon-green)] font-[Orbitron]">2. ¿Por qué este proyecto es importante?</h2>
+      <div class="content-panel p-5 mt-6">
+        <p class="text-cyan-100/90 leading-relaxed">El valor de este proyecto no está en la tarea que realiza, sino en la manera en que la lleva a cabo. Si bien otras IA pueden generar código o buscar enlaces, la verdadera innovación aquí es que Gemini se convierte en un <span class="font-semibold text-white">mentor activo</span>.</p>
+        <p class="mt-3 text-cyan-100/85 leading-relaxed">Este proyecto está diseñado para abordar un problema fundamental en la educación tecnológica: la <span class="font-semibold text-white">brecha entre la teoría y la práctica</span>. No se limita a dar respuestas, sino que guía el proceso de pensamiento, enseñando al usuario a razonar como un programador. Esto representa un salto cualitativo que ninguna otra IA ofrece de manera nativa y conversacional.</p>
+      </div>
+    </section>
+
+    <!-- 3. Aspectos Clave -->
+    <section id="aspectos-clave" class="grid lg:grid-cols-3 gap-6">
+      <article class="content-panel p-6">
+        <h3 class="text-xl font-bold text-[var(--neon-cyan)]">🔹 Utilidad</h3>
+        <p class="mt-2 text-sm md:text-base text-cyan-100/85 leading-relaxed">El proyecto se enfoca en el aprendizaje autodidacta de programación, con un enfoque inicial en <span class="text-white font-semibold">Python</span>. Su principal objetivo es resolver la <em>parálisis del principiante</em>.</p>
+        <p class="mt-2 text-sm md:text-base text-cyan-100/85 leading-relaxed">Serpentor actúa como un <span class="text-white font-semibold">curador de conocimiento personalizado</span> que contextualiza y organiza la información en el momento justo.</p>
+      </article>
+      <article class="content-panel p-6">
+        <h3 class="text-xl font-bold text-[var(--neon-cyan)]">🔹 Creatividad</h3>
+        <ul class="mt-2 space-y-2 text-sm md:text-base list-disc list-inside marker:text-[var(--neon-pink)] text-cyan-100/90 leading-relaxed">
+          <li>Diálogo socrático con preguntas estratégicas.</li>
+          <li>Analogías de la vida real para conceptos complejos.</li>
+          <li>Curación inteligente de recursos en el momento exacto.</li>
+        </ul>
+      </article>
+      <article class="content-panel p-6">
+        <h3 class="text-xl font-bold text-[var(--neon-cyan)]">🔹 Eficacia</h3>
+        <ul class="mt-2 space-y-2 text-sm md:text-base list-disc list-inside marker:text-[var(--neon-pink)] text-cyan-100/90 leading-relaxed">
+          <li><strong>Retorno tangible:</strong> el usuario termina con código funcional hecho por él.</li>
+          <li><strong>Retorno intangible:</strong> desarrolla <span class="font-semibold text-white">pensamiento computacional</span>.</li>
+        </ul>
+      </article>
+      <article class="content-panel p-6 lg:col-span-3">
+        <h3 class="text-xl font-bold text-[var(--neon-cyan)]">🔹 Complejidad (El reto para Gemini)</h3>
+        <ul class="mt-2 space-y-2 text-sm md:text-base list-disc list-inside marker:text-[var(--neon-green)] text-cyan-100/90 leading-relaxed">
+          <li>Análisis de intención.</li>
+          <li>Diagnóstico de nivel.</li>
+          <li>Generación de lógica.</li>
+          <li>Curación contextual de recursos.</li>
+        </ul>
+      </article>
+      <article class="content-panel p-6 lg:col-span-3">
+        <h3 class="text-xl font-bold text-[var(--neon-cyan)]">🔹 Originalidad</h3>
+        <p class="mt-2 text-sm md:text-base text-cyan-100/85 leading-relaxed">Cambia el paradigma: de buscador/generador a <span class="text-white font-semibold">compañero de aprendizaje activo</span>, priorizando el proceso sobre la respuesta final.</p>
+      </article>
+    </section>
+
+    <!-- 4. Escalabilidad -->
+    <section id="escalabilidad" class="cyber p-6 md:p-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--neon-green)] font-[Orbitron]">4. Propuesta de Escalabilidad del Proyecto</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="content-panel p-5">
+          <h3 class="font-bold text-[var(--neon-pink)]">🔸 Fase 1: Fundamentos</h3>
+          <p class="mt-2 text-sm md:text-base text-cyan-100/85 leading-relaxed">Variables, tipos, condicionales, bucles, funciones, listas y diccionarios mediante diálogo socrático.</p>
+        </div>
+        <div class="content-panel p-5">
+          <h3 class="font-bold text-[var(--neon-pink)]">🔸 Fase 2: Rutas + Proyectos</h3>
+          <p class="mt-2 text-sm md:text-base text-cyan-100/85 leading-relaxed">Automatización, ciencia de datos y backend con Django mediante proyectos integradores.</p>
+        </div>
+        <div class="content-panel p-5">
+          <h3 class="font-bold text-[var(--neon-pink)]">🔸 Fase 3: Ecosistema</h3>
+          <p class="mt-2 text-sm md:text-base text-cyan-100/85 leading-relaxed">IDE online y comunidad para compartir proyectos y feedback.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Metodología -->
+    <section id="metodologia" class="cyber p-6 md:p-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--neon-green)] font-[Orbitron]">5. Metodología</h2>
+      <ul class="mt-4 grid md:grid-cols-2 gap-3 text-sm md:text-base list-disc list-inside marker:text-[var(--neon-cyan)] text-cyan-100/90 leading-relaxed">
+        <li><span class="font-semibold text-white">Diseño de contenidos:</span> retos y conceptos progresivos en Python.</li>
+        <li><span class="font-semibold text-white">Desarrollo técnico:</span> integración de Gemini como motor de diálogo pedagógico.</li>
+        <li><span class="font-semibold text-white">Validación inicial:</span> pruebas con autodidactas principiantes.</li>
+        <li><span class="font-semibold text-white">Iteración:</span> mejoras con feedback de usuarios.</li>
+      </ul>
+    </section>
+
+    <!-- 6. Métricas -->
+    <section id="metricas" class="cyber p-6 md:p-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--neon-green)] font-[Orbitron]">6. Métricas de Éxito</h2>
+      <ul class="mt-4 grid md:grid-cols-2 gap-3 text-sm md:text-base list-disc list-inside marker:text-[var(--neon-pink)] text-cyan-100/90 leading-relaxed">
+        <li><span class="font-semibold text-white">Progreso:</span> retos completados.</li>
+        <li><span class="font-semibold text-white">Autonomía:</span> menor dependencia de respuestas directas.</li>
+        <li><span class="font-semibold text-white">Confianza:</span> encuesta antes/después.</li>
+        <li><span class="font-semibold text-white">Calidad del código:</span> estructura, claridad y funcionalidad.</li>
+      </ul>
+    </section>
+
+    <!-- 7. Conclusiones -->
+    <section id="conclusiones" class="cyber p-6 md:p-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--neon-green)] font-[Orbitron]">7. Conclusiones</h2>
+      <div class="content-panel p-5 mt-6">
+        <p class="text-cyan-100/85 leading-relaxed">Serpentor innova en la enseñanza asistida por IA, formando mentalidad de programador mediante acompañamiento activo y conversacional.</p>
+        <p class="mt-3 text-cyan-100/85 leading-relaxed">La escalabilidad a proyectos aplicados y comunidad colaborativa le da alto impacto educativo y profesional.</p>
+      </div>
+    </section>
+
+    <!-- 8. Link -->
+    <section id="link" class="cyber p-6 md:p-8 text-center">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--neon-green)] font-[Orbitron]">8. 🔗 Link del Proyecto</h2>
+      <div class="content-panel p-6 mt-6">
+        <p class="text-cyan-100/85 leading-relaxed">Aquí se compartirá el enlace oficial cuando se publique el prototipo (GitHub/Streamlit).</p>
+        <a href="#" class="mt-6 inline-flex items-center gap-2 btn-neon rounded-xl px-7 py-3 bg-black/60 ring-1 ring-white/10 hover:bg-black/70 transition">
+          <span class="text-lg">👉 Enlace al Proyecto Serpentor</span>
+          <span class="text-sm text-cyan-200">(en desarrollo)</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-cyan-400/20 py-6 text-center text-cyan-200/60">
+    <p>© 2025 Serpentor • Gamer Edition</p>
+  </footer>
+
+  <!-- JS propio -->
+  <script defer src="script.js"></script>
+</body>
+</html>
